@@ -1,0 +1,85 @@
+:root {
+  --color-beaver: #ab8b8b; 
+  --color-pale-dogwood: #ded4d3; 
+  --color-champagne-pink: #cacaca; 
+  --color-rose-quartz: #98aba7; 
+  --color-cadet-gray: #6e8587; 
+}
+
+body {
+  background: linear-gradient(135deg, var(--color-champagne-pink), var(--color-pale-dogwood));
+  color: #4a4a4a; 
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.35); 
+  backdrop-filter: blur(16px);           
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 8px 32px 0 rgba(110, 133, 135, 0.15); 
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 16px;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.glass-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(171, 139, 139, 0.25); 
+  background: rgba(255, 255, 255, 0.75);
+  border-color: var(--color-beaver);
+}
+
+.btn-custom-primary {
+  background-color: var(--color-beaver); 
+  color: white;
+  border: none;
+  transition: 0.2s;
+}
+.btn-custom-primary:hover {
+  background-color: #8f7272; 
+  color: white;
+}
+
+.btn-custom-secondary {
+  background-color: var(--color-cadet-gray); 
+  color: white;
+  border: none;
+}
+.btn-custom-secondary:hover {
+  background-color: #566a6c;
+  color: white;
+}
+
+.nav-link {
+  color: #555 !important;
+  transition: 0.2s;
+}
+
+.nav-link:hover {
+  color: var(--color-beaver) !important;
+}
+
+.nav-link.active-link {
+  font-weight: bold;
+  color: var(--color-beaver) !important; 
+  border-bottom: 3px solid var(--color-beaver);
+}
+
+.form-control, .form-select {
+  background-color: rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  color: #444;
+}
+
+.form-control:focus, .form-select:focus {
+  background-color: rgba(255, 255, 255, 0.9);
+  border-color: var(--color-beaver);
+  box-shadow: 0 0 0 0.25rem rgba(171, 139, 139, 0.25);
+}
